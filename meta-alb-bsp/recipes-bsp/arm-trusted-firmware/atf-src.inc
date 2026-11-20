@@ -1,4 +1,4 @@
 # Copyright 2024 NXP
 
 require recipes-bsp/arm-trusted-firmware/atf-url.inc
-SRCREV ?= "4ca3697fa365c36953c23992717a350ec3e9fe6e"
+SRCREV ?= "5852890b19e605f8feb3d6f090ccf5d2d1f2b39e"

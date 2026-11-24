@@ -2,4 +2,4 @@ URL ?= "git://github.com/nxp-auto-linux/u-boot;protocol=https"
 BRANCH ?= "${RELEASE_BASE}-${PV}"
 SRC_URI = "${URL};branch=${BRANCH}"
 
-SRCREV = "9ed561518ac803570e960d7db96327a2e2d1bd17"
+SRCREV = "2a17539ef9af6ae04a06c1a5c113b20022ed3e29"

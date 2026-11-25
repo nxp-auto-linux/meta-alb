@@ -3,7 +3,7 @@ PV = "6.12.117"
 require recipes-kernel/linux/linux-s32.inc
 
 BRANCH ?= "${RELEASE_BASE}-${PV}"
-SRCREV = "189cf6d9092fe603efedef1b41fcd8bc2fa3dca8"
+SRCREV = "b6cb513d6fb633f3cc304c3f8d288d0923cdf6d9"
 
 LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 
